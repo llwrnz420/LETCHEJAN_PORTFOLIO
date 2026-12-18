@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letchejan Portfolio | Activities</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Letchejan Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activities.html" class="active">Activities</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle" class="btn-icon" title="Toggle Dark/Light Mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h1 class="page-title" style="margin-bottom: 6px;">My Activities</h1>
+          <p class="text-muted">Click any card to open your activity file, or add a new activity below.</p>
+        </div>
+        <button id="openActivityModalBtn" class="btn btn-primary">+ Add Activity</button>
+      </div>
+
+      <div id="activitiesGrid" class="activities-grid"></div>
+    </div>
+  </section>
+
+  <!-- Add Activity Modal -->
+  <div id="activityModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add New Activity</h3>
+        <button class="close-btn" id="closeActivityModal">&times;</button>
+      </div>
+      <form id="activityForm">
+        <div class="form-group">
+          <label for="actTitle">Title</label>
+          <input type="text" id="actTitle" placeholder="e.g., Activity 13" required />
+        </div>
+        <div class="form-group">
+          <label for="actDescription">Description</label>
+          <textarea id="actDescription" rows="3" placeholder="Short description..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="actPath">File Path or Link (optional)</label>
+          <input type="text" id="actPath" placeholder="e.g., act13/activity13.html" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelActivityBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Letchejan Portfolio (Laurence). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

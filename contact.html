@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letchejan Portfolio | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Letchejan Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activities.html">Activities</a>
+        <a href="contact.html" class="active">Contact</a>
+        <button id="themeToggle" class="btn-icon" title="Toggle Dark/Light Mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-container">
+
+        <h1 class="page-title">Contact Me</h1>
+
+        <p class="text-muted">
+          Feel free to connect with me through my social media accounts.
+        </p>
+
+        <div class="social-container">
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/llwrnz"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-card">
+
+                <div class="social-icon">f</div>
+
+                <div>
+                    <h3>Facebook</h3>
+                    <p>Connect with me on Facebook</p>
+                </div>
+
+                <span class="social-arrow">↗</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/llwrnz_"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-card">
+
+                <div class="social-icon">◎</div>
+
+                <div>
+                    <h3>Instagram</h3>
+                    <p>Follow me on Instagram</p>
+                </div>
+
+                <span class="social-arrow">↗</span>
+            </a>
+
+            <!-- Gmail -->
+            <a href="mailto:laurenceletchejan@gmail.com"
+               class="social-card">
+
+                <div class="social-icon">✉</div>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>Send me an email</p>
+                </div>
+
+                <span class="social-arrow">↗</span>
+            </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="map-heading">
+        <div>
+          <p class="eyebrow">LOCAL GUIDE</p>
+          <h2 id="map-title">Manolo Fortich, Bukidnon</h2>
+          <p class="text-muted">Explore ten important locations around the municipality.</p>
+        </div>
+
+        <form id="place-search" class="place-search">
+          <label class="visually-hidden" for="place-search-input">Find a pinned location</label>
+          <input
+            id="place-search-input"
+            type="search"
+            list="place-search-options"
+            placeholder="Search a location"
+            autocomplete="off"
+          />
+          <datalist id="place-search-options"></datalist>
+          <button type="submit">Find</button>
+        </form>
+      </div>
+      <p id="map-status" class="map-status" role="status" aria-live="polite"></p>
+      <div id="experience-map" role="application" aria-label="Map of ten pinned locations in Manolo Fortich, Bukidnon"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Letchejan Portfolio (Laurence). All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
